@@ -115,9 +115,13 @@ No activation keys, subscriptions or paid features.
 
 This is a closed-source hobby project developed in stages. Previously completed sections were not necessarily retested whenever new features were added. Therefore, some bugs may still exist.
 
-The software is provided as-is, without warranty. Regular updates, new features and bug fixes are not guaranteed.
+The software is provided as-is, without warranty, to the extent permitted by applicable law. Regular updates, new features and bug fixes are not guaranteed.
 
 All calculation results must be independently verified before being used in actual ECU calibration.
+
+Software calculations do not establish the safety of an engine, turbocharger or fuel system. Always verify actual component limitations, measurements and operating conditions.
+
+Statutory rights remain unaffected.
 
 The application supports English and Polish. The installer is in English.
 
@@ -174,9 +178,13 @@ Nie ma kluczy aktywacyjnych, abonamentów ani płatnych funkcji.
 
 Jest to projekt hobbystyczny z zamkniętym kodem źródłowym, który powstawał etapami. Po dodaniu kolejnej sekcji niekoniecznie wracałem do testowania poprzednich, dopóki znowu nie były mi potrzebne. Nie wykluczam więc, że gdzieś mogły pozostać jakieś błędy.
 
-Program udostępniam w obecnej postaci, bez gwarancji poprawności działania. Nie obiecuję regularnych aktualizacji, dodawania kolejnych funkcji ani poprawiania wszystkich ewentualnych błędów.
+Program udostępniam w obecnej postaci, bez gwarancji poprawności działania, w zakresie dozwolonym przez obowiązujące prawo. Nie obiecuję regularnych aktualizacji, dodawania kolejnych funkcji ani poprawiania wszystkich ewentualnych błędów.
 
 Wyniki obliczeń należy zweryfikować przed wykorzystaniem ich w praktyce.
+
+Obliczenia nie stanowią potwierdzenia bezpieczeństwa silnika, turbosprężarki ani układu paliwowego. Należy uwzględniać rzeczywiste ograniczenia podzespołów, wyniki pomiarów i warunki pracy.
+
+Prawa ustawowe użytkowników pozostają nienaruszone.
 
 Aplikacja dostępna jest w języku polskim i angielskim. Instalator jest w języku angielskim.
 
@@ -184,9 +192,67 @@ Bawcie się dobrze! ;)
 
 ---
 
+## Third-party software / Komponenty zewnętrzne
+
+CONMIR AIRIQ Calculator uses dynamically linked Qt 6.12.1 libraries under their applicable open-source licenses, including LGPL 3.0.
+
+The installer uses Qt Installer Framework 4.11.0, built with Qt 6.9.3.
+
+### Qt application libraries
+
+- Qt Core
+- Qt GUI
+- Qt Widgets
+- Qt Network
+- Qt SVG
+- Qt Image Formats
+- Qt Translations
+
+### Qt Installer Framework
+
+- Version: 4.11.0
+- Qt version: 6.9.3
+- Build date: March 10, 2026
+- Source revision: `aac2cf9c93b80a0f5959ab6c8a00bc378c54fdec`
+
+### Upstream source code and license references
+
+- [Qt 6.12.1 source modules](https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/)
+- [Qt 6.9.3 source code](https://download.qt.io/archive/qt/6.9/6.9.3/)
+- [Qt Installer Framework source repository](https://github.com/qtproject/installer-framework)
+- [Qt Installer Framework source revision](https://github.com/qtproject/installer-framework/tree/aac2cf9c93b80a0f5959ab6c8a00bc378c54fdec)
+- [GNU LGPL 3.0](https://www.gnu.org/licenses/lgpl-3.0.html)
+- [GNU GPL 3.0](https://www.gnu.org/licenses/gpl-3.0.html)
+- [Qt GPL Exception 1.0](https://doc.qt.io/qt-6/qt-gpl-exception-1-0.html)
+- [Qt licensing information](https://www.qt.io/licensing/)
+
+Third-party components retain their respective copyrights and licenses.
+
+The AIRIQ application license does not restrict the rights granted by third-party open-source licenses, including replacement and modification of LGPL libraries and reverse engineering necessary to debug such modifications.
+
+License texts and additional third-party information are included in the `licenses` directory of the installed application.
+
+The AIRIQ application itself is proprietary, closed-source freeware. The open-source licenses of third-party components do not automatically apply to the proprietary application code.
+
+---
+
+Program wykorzystuje dynamicznie dołączane biblioteki Qt 6.12.1. Instalator wykorzystuje Qt Installer Framework 4.11.0 zbudowany z użyciem Qt 6.9.3.
+
+Komponenty zewnętrzne zachowują własne licencje oraz prawa autorskie.
+
+Licencja AIRIQ nie ogranicza praw wynikających z licencji komponentów zewnętrznych, w tym prawa do wymiany i modyfikacji bibliotek LGPL oraz inżynierii wstecznej niezbędnej do debugowania takich modyfikacji.
+
+Teksty licencji oraz dodatkowe informacje znajdują się w katalogu `licenses` zainstalowanego programu.
+
+Kod źródłowy samej aplikacji AIRIQ pozostaje zamknięty.
+
+---
+
 ## Author / Autor
 
 **@sdreo**
+
+Copyright © 2025–2026 @sdreo
 
 [CONMIR.PL](https://conmir.pl) | [JDGARAGE.PL](https://jdgarage.pl)
 
