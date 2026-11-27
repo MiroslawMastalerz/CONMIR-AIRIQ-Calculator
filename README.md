@@ -267,6 +267,7 @@ Jeżeli program Ci się podoba i jest przydatny w Twojej pracy lub zabawie z sam
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-Support%20me-orange?style=for-the-badge)](https://buycoffee.to/asdero)
 
 **https://buycoffee.to/asdero**
+[![Buy me a coffee](screenshots/QR_buycoffee.png)](https://buycoffee.to/asdero)
 
 Your support is entirely voluntary.
 
