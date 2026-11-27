@@ -1,10 +1,68 @@
 # CONMIR AIRIQ Calculator
 
-Free ECU tuning and engine calculation tool for Windows x64.
+**Free ECU tuning and engine calculation tool for Windows x64.**
+
+![Version](https://img.shields.io/badge/Version-4.5.2-red)
+![Platform](https://img.shields.io/badge/Platform-Windows%20x64-blue)
+![License](https://img.shields.io/badge/License-Freeware-green)
+![Languages](https://img.shields.io/badge/Languages-EN%20%2F%20PL-blue)
 
 ## 📥 Download / Pobierz
 
 [**Download the latest version / Pobierz najnowszą wersję**](https://github.com/MiroslawMastalerz/CONMIR-AIRIQ-Calculator/releases/latest)
+
+---
+
+## 📸 Screenshots / Zrzuty ekranu
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>AIR / IQ</b><br>
+      <img src="screenshots/air-iq.png" width="100%">
+    </td>
+    <td align="center" width="50%">
+      <b>Volumetric Efficiency (VE)</b><br>
+      <img src="screenshots/volumetric-efficiency.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Turbocharger calculations</b><br>
+      <img src="screenshots/turbo.png" width="100%">
+    </td>
+    <td align="center">
+      <b>MAF calculations</b><br>
+      <img src="screenshots/maf.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Injection timing</b><br>
+      <img src="screenshots/injection.png" width="100%">
+    </td>
+    <td align="center">
+      <b>Engine power and torque</b><br>
+      <img src="screenshots/engine.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>AFR / Lambda</b><br>
+      <img src="screenshots/afr-lambda.png" width="100%">
+    </td>
+    <td align="center">
+      <b>Interpolation / Extrapolation</b><br>
+      <img src="screenshots/interpolation-extrapolation.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <b>Built-in Help Center</b><br>
+      <img src="screenshots/help-center.png" width="80%">
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -47,10 +105,11 @@ Now I have decided to share it with the automotive community.
 - Detailed offline documentation
 - Context-sensitive help
 - Practical calculation examples
+- Offline Windows x64 installer
 
 ### License and disclaimer
 
-The software is completely free for personal and commercial use.
+**The software is completely free for personal and commercial use.**
 
 No activation keys, subscriptions or paid features.
 
@@ -59,6 +118,8 @@ This is a closed-source hobby project developed in stages. Previously completed 
 The software is provided as-is, without warranty. Regular updates, new features and bug fixes are not guaranteed.
 
 All calculation results must be independently verified before being used in actual ECU calibration.
+
+The application supports English and Polish. The installer is in English.
 
 Enjoy! ;)
 
@@ -103,10 +164,11 @@ Teraz postanowiłem podzielić się nim z innymi.
 - Rozbudowana dokumentacja offline
 - Pomoc kontekstowa
 - Praktyczne przykłady obliczeń
+- Instalator offline dla Windows x64
 
 ### Licencja i zastrzeżenia
 
-Program jest całkowicie darmowy, również do użytku komercyjnego.
+**Program jest całkowicie darmowy, również do użytku komercyjnego.**
 
 Nie ma kluczy aktywacyjnych, abonamentów ani płatnych funkcji.
 
@@ -115,6 +177,8 @@ Jest to projekt hobbystyczny z zamkniętym kodem źródłowym, który powstawał
 Program udostępniam w obecnej postaci, bez gwarancji poprawności działania. Nie obiecuję regularnych aktualizacji, dodawania kolejnych funkcji ani poprawiania wszystkich ewentualnych błędów.
 
 Wyniki obliczeń należy zweryfikować przed wykorzystaniem ich w praktyce.
+
+Aplikacja dostępna jest w języku polskim i angielskim. Instalator jest w języku angielskim.
 
 Bawcie się dobrze! ;)
 
@@ -130,7 +194,7 @@ Bawcie się dobrze! ;)
 
 ## ☕ Buy me a coffee / Postaw mi kawę
 
-If you like my software and find it useful in your work or automotive hobby, feel free to buy me a coffee!
+If you like my software and find it useful in your work or automotive hobby, feel free to buy me a coffee! ;)
 
 Jeżeli program Ci się podoba i jest przydatny w Twojej pracy lub zabawie z samochodami, możesz postawić mi kawę. ;)
 
