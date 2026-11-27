@@ -267,7 +267,7 @@ Jeżeli program Ci się podoba i jest przydatny w Twojej pracy lub zabawie z sam
 
 **https://buycoffee.to/asdero**
 <a href="https://buycoffee.to/asdero">
-  <img src="screenshots/buycoffee-qr.png" width="150" alt="Buy me a coffee">
+  <img src="screenshots/QR_buycoffee.png" width="150" alt="Buy me a coffee">
 </a>
 
 Your support is entirely voluntary.
