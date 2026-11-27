@@ -254,7 +254,6 @@ Kod źródłowy samej aplikacji AIRIQ pozostaje zamknięty.
 
 Copyright © 2025–2026 @sdreo
 
-[CONMIR.PL](https://conmir.pl) | [JDGARAGE.PL](https://jdgarage.pl)
 
 ---
 
@@ -267,7 +266,9 @@ Jeżeli program Ci się podoba i jest przydatny w Twojej pracy lub zabawie z sam
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-Support%20me-orange?style=for-the-badge)](https://buycoffee.to/asdero)
 
 **https://buycoffee.to/asdero**
-[![Buy me a coffee](screenshots/QR_buycoffee.png)](https://buycoffee.to/asdero)
+<a href="https://buycoffee.to/asdero">
+  <img src="screenshots/buycoffee-qr.png" width="150" alt="Buy me a coffee">
+</a>
 
 Your support is entirely voluntary.
 
